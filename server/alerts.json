@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1d1ea2c8-9405-4779-b6d4-3b379b6bc5f7",
+    "country": "India",
+    "city": "Mumbai",
+    "visaType": "Student",
+    "status": "Active",
+    "createdAt": "2026-01-28T12:06:30.121Z"
+  },
+  {
+    "id": "0dcc9328-978b-44e3-9bd3-6dd125bb7b6a",
+    "country": "India",
+    "city": "Chennai",
+    "visaType": "Tourist",
+    "status": "Active",
+    "createdAt": "2026-01-28T12:06:58.630Z"
+  },
+  {
+    "id": "d17673ae-6ae5-4818-a557-1a1659602bdf",
+    "country": "USA",
+    "city": "New York",
+    "visaType": "Business",
+    "status": "Active",
+    "createdAt": "2026-01-28T12:07:14.147Z"
+  }
+]
